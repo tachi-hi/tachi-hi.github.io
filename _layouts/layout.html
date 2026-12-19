@@ -20,7 +20,7 @@
   <script src="https://cdn.jsdelivr.net/npm/jsqr@1.4.0/dist/jsQR.min.js"></script>
   {% endif %}
 </head>
-<body>
+<body{% if page.body_class %} class="{{ page.body_class }}"{% endif %}>
   <header class="site-header">
     <a href="{{ site.baseurl }}/" class="site-header-link">Hideyuki Tachibana's Personal Web Page</a>
     <canvas id="site-qr" class="site-header-qr"></canvas>

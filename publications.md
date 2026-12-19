@@ -1,20 +1,22 @@
 ---
 layout: layout
 title: Publications
+body_class: publications
 custom_js:
   - js/publications.js
 ---
 
-[[Back]](index.html)
-
-# Publications
-
 {% assign repository = site.github.repository_nwo | default: 'tachi-hi/tachi-hi.github.io' %}
 {% assign revision = site.github.build_revision | default: 'main' %}
-<small><a id="publication-history" href="https://github.com/{{ repository }}/commits/{{ revision }}/{{ page.path }}"
-  data-commits-url="https://api.github.com/repos/{{ repository }}/commits?sha={{ revision }}&amp;path={{ page.path }}&amp;per_page=1">Update history</a></small>
-
-See also: [My Research Materials](https://tachi-hi.github.io/research/)
+<nav class="publication-nav" aria-label="Research">
+  <a href="index.html">← Back</a>
+  <a href="https://tachi-hi.github.io/research/">My Research Materials</a>
+</nav>
+<div class="publication-heading">
+  <h1 id="publications">Publications</h1>
+  <a id="publication-history" href="https://github.com/{{ repository }}/commits/{{ revision }}/{{ page.path }}"
+    data-commits-url="https://api.github.com/repos/{{ repository }}/commits?sha={{ revision }}&amp;path={{ page.path }}&amp;per_page=1">Update history</a>
+</div>
 
 > **Note:**
 > This page is periodically updated using information retrieved by generative AI and may not reflect the most recent publications.
