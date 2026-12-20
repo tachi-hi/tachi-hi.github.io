@@ -8,14 +8,21 @@ custom_js:
 
 {% assign repository = site.github.repository_nwo | default: 'tachi-hi/tachi-hi.github.io' %}
 {% assign revision = site.github.build_revision | default: 'main' %}
+{% capture arxiv_icon %}<i class="ai ai-arxiv" aria-hidden="true"></i>{% endcapture %}
+{% capture rg_icon %}<i class="fa-brands fa-researchgate" aria-hidden="true"></i>{% endcapture %}
+{% capture github_icon %}<i class="fa-brands fa-github" aria-hidden="true"></i>{% endcapture %}
+{% capture pdf_icon %}<i class="fa-solid fa-file-pdf" aria-hidden="true"></i>{% endcapture %}
+{% capture program_icon %}<i class="fa-regular fa-calendar-days" aria-hidden="true"></i>{% endcapture %}
+{% capture ieee_icon %}<i class="ai ai-ieee" aria-hidden="true"></i>{% endcapture %}
+{% capture audio_icon %}<i class="fa-solid fa-headphones" aria-hidden="true"></i>{% endcapture %}
 <nav class="publication-nav" aria-label="Research">
   <a href="index.html">← Back</a>
   <a href="https://tachi-hi.github.io/research/">My Research Materials</a>
 </nav>
 <div class="publication-heading">
   <h1 id="publications">Publications</h1>
-  <a id="publication-history" href="https://github.com/{{ repository }}/commits/{{ revision }}/{{ page.path }}"
-    data-commits-url="https://api.github.com/repos/{{ repository }}/commits?sha={{ revision }}&amp;path={{ page.path }}&amp;per_page=1">Update history</a>
+  <time id="publication-updated" hidden
+    data-commits-url="https://api.github.com/repos/{{ repository }}/commits?sha={{ revision }}&amp;path={{ page.path }}&amp;per_page=1"></time>
 </div>
 
 > **Note:**
@@ -32,39 +39,41 @@ custom_js:
 **"NLP2026 Workshop: Fine-Tuning and Evaluation for Large Language Models II,"**
 *Journal of Natural Language Processing*, Vol. 33, No. 2, pp. 1081-1089, Jun. 2026. *(Invited article, non-refereed, in Japanese)*
    + 大北剛, 勝又智, 清丸寛一, 児玉貴志, 高橋諒, **橘秀幸**, 中山功太, 宮尾祐介, 劉超然, **"NLP2026 併設ワークショップ第2回「大規模言語モデルのファインチューニング技術と評価」"**, *自然言語処理*, Vol. 33, No. 2, pp. 1081-1089, 2026年6月（招待記事・査読なし）
-[[Paper (J-Stage)](https://doi.org/10.5715/jnlp.33.1081)]
-[[Workshop](https://llm-jp.github.io/tuning-competition/2026/workshop.html)]
+[[J-STAGE]](https://doi.org/10.5715/jnlp.33.1081)
+[[{{ program_icon }} Workshop]](https://llm-jp.github.io/tuning-competition/2026/workshop.html)
 
 1. **Hideyuki Tachibana**, Yu Mizuno, Nobutaka Ono, Shigeki Sagayama,
 **"A Real-time Audio-to-audio Karaoke Generation System for Monaural Recordings Based on Singing Voice Suppression and Key Conversion Techniques"**, Journal of Information Processing, Vol. 24, No. 3, pp. 470--482, May. 2016 *IF : n/a*
-... [[Paper (J-Stage)](https://doi.org/10.2197/ipsjjip.24.470)]
-[[Preprint](http://id.nii.ac.jp/1001/00160331/)]
-[[Supplementary Material (Video Demo)](http://id.nii.ac.jp/1012/00000006/)]
-[[Codes](https://github.com/tachi-hi/euterpe)]
-[[Subsidiary codes](https://github.com/tachi-hi/temperament4fft)]
+... [[J-STAGE]](https://doi.org/10.2197/ipsjjip.24.470)
+[[IPSJ]](https://ipsj.ixsq.nii.ac.jp/records/160365)
+[[<i class="fa-solid fa-video" aria-hidden="true"></i> IPSJ video demo]](https://ipsj.ixsq.nii.ac.jp/records/242333)
+[[{{ github_icon }} Euterpe]](https://github.com/tachi-hi/euterpe "GitHub")
+[[{{ github_icon }} temperament4fft]](https://github.com/tachi-hi/temperament4fft "GitHub")
 
 1. **Hideyuki Tachibana**, Nobutaka Ono, Hirokazu Kameoka, Shigeki Sagayama,
 **"Harmonic Percussive Sound Separation Based on Anisotropic Smoothness of Spectrograms,"**
 *IEEE/ACM Trans. Audio, Speech and Language Processing*,
 Vol. 22, No. 12, pp. 2059--2073, Dec. 2014. *IF: 2.625*
-... [[IEEEXplore](https://doi.org/10.1109/TASLP.2014.2351131)]
-[[Author's copy (PDF)](https://tachi-hi.github.io/research/pdf/tachibanaTASLP201412.pdf)]
-[[Codes](https://github.com/tachi-hi/HPSS)]
+... [[{{ ieee_icon }} IEEE Xplore]](https://doi.org/10.1109/TASLP.2014.2351131)
+[[{{ pdf_icon }} Research Materials]](https://tachi-hi.github.io/research/pdf/tachibanaTASLP201412.pdf)
+[[{{ github_icon }} HPSS]](https://github.com/tachi-hi/HPSS "GitHub")
 
 1. **Hideyuki Tachibana**, Nobutaka Ono, Shigeki Sagayama,
 **"Singing Voice Enhancement in Monaural Music Signals Based on Two-stage Harmonic/Percussive Sound Separation on Multiple Resolution Spectrograms,"**
 *IEEE/ACM Trans. Audio, Speech and Language Processing*,
 Vol. 22, No. 1, pp. 228--237, Jan., 2014. *IF: 2.625*
-... [[IEEEXplore](https://doi.org/10.1109/TASLP.2013.2287052)]
-[[Author's copy (PDF)](https://tachi-hi.github.io/research/pdf/tachibanaTASLP201401.pdf)]
-[[Codes](https://github.com/tachi-hi/slidingHPSS)]
+... [[{{ ieee_icon }} IEEE Xplore]](https://doi.org/10.1109/TASLP.2013.2287052)
+[[{{ pdf_icon }} Research Materials]](https://tachi-hi.github.io/research/pdf/tachibanaTASLP201401.pdf)
+[[{{ github_icon }} slidingHPSS]](https://github.com/tachi-hi/slidingHPSS "GitHub")
+[[{{ github_icon }} py2shpss]](https://github.com/tachi-hi/py2shpss "GitHub")
+[[PyPI: py2shpss]](https://pypi.org/project/py2shpss/)
 
 1. **Hideyuki Tachibana**, Takafumi Suzuki, Kunihiko Mabuchi,
 **"Estimating Isometric Tension of Finger Muscle Using Needle EMG Signals and the Twitch Contraction Model,"**
 *IEEJ Trans. Electronics, Information and Systems*,
 Vol. 130, No. 2, pp. 254-260, Feb., 2010. *IF: ---* *(in Japanese)*
    + **橘秀幸**, 鈴木隆文, 満渕邦彦, **"針筋電信号と単収縮畳み込みモデルによる手指筋の等尺性収縮時張力の推定"** *電気学会論文誌 C*, Vol. 130, No. 2, pp. 254-260, Feb., 2010.
-... [[Paper (J-Stage)](https://www.jstage.jst.go.jp/article/ieejeiss/130/2/130_2_254/_article/-char/ja/)]
+... [[J-STAGE]](https://www.jstage.jst.go.jp/article/ieejeiss/130/2/130_2_254/_article/-char/ja/)
 
 ## Patents and Patent Applications
 
@@ -85,263 +94,280 @@ Vol. 130, No. 2, pp. 254-260, Feb., 2010. *IF: ---* *(in Japanese)*
 1. **橘秀幸**, 稲原宗能, 髙﨑環, 福地成彦,
 **"LLMとハルシネーション ―基礎と対策―"**,
 オーム社, 2025年6月
-[[オーム社](https://www.ohmsha.co.jp/book/9784274233616/)]
-[[Amazon](https://www.amazon.co.jp/dp/4274233618)]
+[[オーム社]](https://www.ohmsha.co.jp/book/9784274233616/)
+[[Amazon]](https://www.amazon.co.jp/dp/4274233618)
 
 ## Doctoral Dissertation
 1. **Hideyuki Tachibana**,
 **"Music Signal Processing Exploiting Spectral Fluctuation of Singing Voice Using Harmonic/Percussive Sound Separation,"**
 The University of Tokyo, Mar. 2014.
-[[UTokyo Repository](https://doi.org/10.15083/00007170)]
-[[PDF](https://repository.dl.itc.u-tokyo.ac.jp/record/7179/files/A30779.pdf)]
+[[DOI]](https://doi.org/10.15083/00007170)
+[[{{ pdf_icon }} UTokyo Repository]](https://repository.dl.itc.u-tokyo.ac.jp/record/7179/files/A30779.pdf)
+[[{{ github_icon }} Euterpe]](https://github.com/tachi-hi/euterpe "GitHub")
 
 ## Refereed Conference Papers
 1. Miwa Masano, Hirokazu Kiyomaru, Atsushi Keyaki, Kaito Horio, Rei Minamoto, Ribeka Keyaki, Kouta Nakayama, **Hideyuki Tachibana**, Daisuke Kawahara,
 **"Constructing a Japanese Verdict Prediction Dataset for Fact-Checking of LLM-Generated Texts,"**
 *Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 4: Student Research Workshop)*,
 pp. 1139-1151, Jul. 2026, San Diego, USA.
-[[ACL Anthology](https://aclanthology.org/2026.acl-srw.99/)]
+[[ACL Anthology]](https://aclanthology.org/2026.acl-srw.99/)
 
 1. Miwa Masano, Ribeka Keyaki, Atsushi Keyaki, Rei Minamoto, Kaito Horio, Hirokazu Kiyomaru, Kouta Nakayama, **Hideyuki Tachibana**, Daisuke Kawahara,
 **"Constructing a Japanese Claim Decomposition Dataset for Fact-Checking of LLM-Generated Texts,"**
 *Proceedings of the Fifteenth Language Resources and Evaluation Conference (LREC 2026)*,
 pp. 2362-2375, May 2026, Palma de Mallorca, Spain (hybrid).
-[[ACL Anthology](https://aclanthology.org/2026.lrec-1.186/)]
+[[ACL Anthology]](https://aclanthology.org/2026.lrec-1.186/)
 
 1. Ha-Thanh Nguyen, **Hideyuki Tachibana**, Chaoran Liu, Qianying Liu, Su Myat Noe, Koichi Takeda, Sadao Kurohashi,
 **"BIS Reasoning 1.0: The First Large-Scale Japanese Benchmark for Belief-Inconsistent Syllogistic Reasoning,"**
 *Proceedings of the Fifteenth Language Resources and Evaluation Conference (LREC 2026)*,
 pp. 2211-2219, May 2026, Palma de Mallorca, Spain (hybrid).
-[[ACL Anthology](https://aclanthology.org/2026.lrec-1.173/)]
-[[arXiv:2506.06955](https://arxiv.org/abs/2506.06955)]
+[[ACL Anthology]](https://aclanthology.org/2026.lrec-1.173/)
+[[{{ arxiv_icon }} arXiv:2506.06955]](https://arxiv.org/abs/2506.06955)
 
 1. Chihiro Yano, Akihiko Fukuchi, Shoko Fukasawa, **Hideyuki Tachibana**, Yotaro Watanabe,
 **"Multilingual Sentence-T5: Scalable Sentence Encoders for Multilingual Applications,"**
 *LREC-COLING 2024*, pp. 11849-11858, May 2024, Turin, Italy (hybrid).
-[[ACL Anthology](https://aclanthology.org/2024.lrec-main.1034/)]
-[[arXiv:2403.17528](https://arxiv.org/abs/2403.17528)]
+[[ACL Anthology]](https://aclanthology.org/2024.lrec-main.1034/)
+[[{{ arxiv_icon }} arXiv:2403.17528]](https://arxiv.org/abs/2403.17528)
 
 1. Mocho Go, **Hideyuki Tachibana**,
 **"gSwin: Gated MLP Vision Model with Hierarchical Structure of Shifted Window,"**
 *Proceedings of 2023 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP 2023),*
 pp. 1-5, Jun. 2023, Rhodes, Greece.
-[[IEEEXplore](https://doi.org/10.1109/ICASSP49357.2023.10096453)]
-[[arXiv:2208.11718](https://arxiv.org/abs/2208.11718)]
+[[{{ ieee_icon }} IEEE Xplore]](https://doi.org/10.1109/ICASSP49357.2023.10096453)
+[[{{ arxiv_icon }} arXiv:2208.11718]](https://arxiv.org/abs/2208.11718)
 
 1. **Hideyuki Tachibana**, Muneyoshi Inahara, Mocho Go, Yotaro Katayama, Yotaro Watanabe,
 **"Diffusion Generative Vocoder for Fullband Speech Synthesis Based on Weak Third-order SDE Solver,"**
 *Proceedings of INTERSPEECH 2022*, pp. 1641-1645, Sep. 2022, Incheon, South Korea (virtual poster).
-[[ISCA Archive](https://www.isca-archive.org/interspeech_2022/tachibana22_interspeech.html)]
+[[ISCA Archive]](https://www.isca-archive.org/interspeech_2022/tachibana22_interspeech.html)
+[[{{ audio_icon }} WaveGRIT (3rd) audio]](https://tachi-hi.github.io/research/is2022/index.html)
 
 1. **Hideyuki Tachibana**,
 **"Towards Listening to 10 People Simultaneously: An Efficient Permutation Invariant Training of Audio Source Separation Using Sinkhorn's Algorithm,"**
 *Proceedings of 2021 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP 2021),*
 pp. 491-495, Jun. 2021, Toronto, Canada (fully virtual).
-[[IEEEXplore](https://doi.org/10.1109/ICASSP39728.2021.9414508)]
-[[arXiv:2010.11871](https://arxiv.org/abs/2010.11871)]
+[[{{ ieee_icon }} IEEE Xplore]](https://doi.org/10.1109/ICASSP39728.2021.9414508)
+[[{{ arxiv_icon }} arXiv:2010.11871]](https://arxiv.org/abs/2010.11871)
+[[{{ audio_icon }} SinkPIT audio]](https://tachi-hi.github.io/research/sinkpit/sinkpit.html)
+[[{{ github_icon }} Asteroid]](https://github.com/asteroid-team/asteroid/blob/master/asteroid/losses/sinkpit_wrapper.py "GitHub: SinkPIT")
 
 1. **Hideyuki Tachibana**, Yotaro Katayama,
 **"Accent estimation of Japanese words from their surfaces and romanizations for building large vocabulary accent dictionaries,"**
 *Proceedings of 2020 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP 2020),*
 pp. 8059-8063, May 2020, Barcelona, Spain (fully virtual).
-[[IEEEXplore](https://doi.org/10.1109/ICASSP40776.2020.9054081)]
-[[arXiv:2009.09679](https://arxiv.org/abs/2009.09679)]
-[[Codes](https://github.com/PKSHATechnology-Research/tdmelodic)]
+[[{{ ieee_icon }} IEEE Xplore]](https://doi.org/10.1109/ICASSP40776.2020.9054081)
+[[{{ arxiv_icon }} arXiv:2009.09679]](https://arxiv.org/abs/2009.09679)
+[[{{ github_icon }} tdmelodic]](https://github.com/PKSHATechnology-Research/tdmelodic "GitHub")
+[[PyPI: tdmelodic]](https://pypi.org/project/tdmelodic/)
 
 1. **Hideyuki Tachibana**, Katsuya Uenoyama, Shunsuke Aihara,
 **"Efficiently Trainable Text-to-Speech System Based on Deep Convolutional Networks with Guided Attention,"**
 *Proceedings of 2018 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP 2018),*
 pp. 4784-4788, Apr. 2018, Calgary, Canada.
-[[IEEEXplore](https://doi.org/10.1109/ICASSP.2018.8461829)]
-[[arXiv:1710.08969](https://arxiv.org/abs/1710.08969)]
+[[{{ ieee_icon }} IEEE Xplore]](https://doi.org/10.1109/ICASSP.2018.8461829)
+[[{{ arxiv_icon }} arXiv:1710.08969]](https://arxiv.org/abs/1710.08969)
+[[{{ audio_icon }} DCTTS audio]](https://tachi-hi.github.io/tts_samples/)
 
 1. **Hideyuki Tachibana**, Hirokazu Kameoka, Nobutaka Ono, Shigeki Sagayama,
 **"Comparative Evaluations of Various Harmonic/Percussive Sound Separation Algorithms Based on Anisotropic Continuity of Spectrogram,"**
 *Proceedings of 2012 IEEE International Conference on Acoustics, Speech, and Signal Processing (ICASSP2012),*
 pp. 465-468, Mar. 2012, Kyoto, Japan.
-[[IEEEXplore](https://doi.org/10.1109/ICASSP.2012.6287917)]
-[[Author's copy (PDF)](https://www.kecl.ntt.co.jp/people/kameoka.hirokazu/publications/Tachibana2012ICASSP03published.pdf)]
+[[{{ ieee_icon }} IEEE Xplore]](https://doi.org/10.1109/ICASSP.2012.6287917)
+[[{{ pdf_icon }} NTT CS Labs]](https://www.kecl.ntt.co.jp/people/kameoka.hirokazu/publications/Tachibana2012ICASSP03published.pdf)
+[[{{ rg_icon }} ResearchGate]](https://www.researchgate.net/publication/261113954_Comparative_evaluations_of_various_harmonicpercussive_sound_separation_algorithms_based_on_anisotropic_continuity_of_spectrogram)
 
 1. Ngoc Q. K. Duong, **Hideyuki Tachibana**, Emmanuel Vincent, Nobutaka Ono, Remi Gribonval, Shigeki Sagayama,
 **"Multichannel Harmonic and Percussive Component Separation by Joint Modeling of Spatial and Spectral Continuity,"**
 *Proceedings of 2011 IEEE International Conference on Acoustics, Speech, and Signal Processing (ICASSP2011),*
 pp. 205-208, May 2011, Prague, Czech Republic.
-[[IEEEXplore](https://doi.org/10.1109/ICASSP.2011.5946376)]
-[[HAL](https://hal.science/inria-00557145)]
+[[{{ ieee_icon }} IEEE Xplore]](https://doi.org/10.1109/ICASSP.2011.5946376)
+[[HAL]](https://hal.science/inria-00557145)
+[[{{ rg_icon }} ResearchGate]](https://www.researchgate.net/publication/48412429_Multichannel_harmonic_and_percussive_component_separation_by_joint_modeling_of_spatial_and_spectral_continuity)
 
 1. **Hideyuki Tachibana**, Nobutaka Ono, Shigeki Sagayama,
 **"Singing Voice Enhancement for Monaural Music Signals Based on Multiple Time-Frequency Analysis,"**
 *Proceedings of InterSinging 2010*, pp. 35-38, Oct. 2010, The University of Tokyo, Tokyo, Japan.
-[[ISCA Archive](https://www.isca-archive.org/intersinging_2010/tachibana10b_intersinging.html)]
+[[ISCA Archive]](https://www.isca-archive.org/intersinging_2010/tachibana10b_intersinging.html)
+[[{{ rg_icon }} ResearchGate]](https://www.researchgate.net/publication/268265313_Singing_Voice_Enhancement_for_Monaural_Music_Signals_Based_on_Multiple_Time-Frequency_Analysis)
 
 1. **Hideyuki Tachibana**, Takuma Ono, Nobutaka Ono, Shigeki Sagayama,
 **"Melody Line Estimation in Homophonic Music Audio Signals Based on Temporal-Variability of Melodic Source,"**
 *Proceedings of 2010 IEEE International Conference of Acoustics, Speech, and Signal Processing (ICASSP2010),*
 pp. 425-428, Mar. 2010, Dallas, USA.
-[[IEEEXplore](https://doi.org/10.1109/ICASSP.2010.5495764)]
+[[{{ ieee_icon }} IEEE Xplore]](https://doi.org/10.1109/ICASSP.2010.5495764)
+[[{{ rg_icon }} ResearchGate]](https://www.researchgate.net/publication/224150325_Melody_line_estimation_in_homophonic_music_audio_signals_based_on_temporal-variability_of_melodic_source)
+[[{{ github_icon }} py2shpss]](https://github.com/tachi-hi/py2shpss "GitHub")
+[[PyPI: py2shpss]](https://pypi.org/project/py2shpss/)
 
 1. Takuya Yoshioka, **Hideyuki Tachibana**, Tomohiro Nakatani, Masato Miyoshi,
 **"Adaptive Dereverberation of Speech Signals with Speaker-Position Change Detection,"**
 *Proceedings of 2009 IEEE International Conference of Acoustics, Speech, and Signal Processing (ICASSP2009),*
 pp. 3733-3736, Apr. 2009, Taipei, Taiwan.
-[[IEEEXplore](https://doi.org/10.1109/ICASSP.2009.4960438)]
+[[{{ ieee_icon }} IEEE Xplore]](https://doi.org/10.1109/ICASSP.2009.4960438)
+[[{{ rg_icon }} ResearchGate]](https://www.researchgate.net/publication/220733452_Adaptive_dereverberation_of_speech_signals_with_speaker-position_change_detection)
 
 ## arXiv Preprints
 1. LLM-jp (Chaoran Liu, Daisuke Kawahara, **Hideyuki Tachibana**, Hirokazu Kiyomaru, Jun Suzuki, Koshi Eguchi, Kouta Nakayama, Qianying Liu, Rio Yokota, Ryo Takahashi, Sadao Kurohashi, Sosuke Hosokawa, Taishi Nakamura, Takashi Kodama, Yun-Ang Wu, Yusuke Miyao, Yusuke Oda),
 **"LLM-jp-4 Technical Report,"**
-arXiv:2610.19331, 2026
-[[arXiv](https://arxiv.org/abs/2610.19331)]
+2026
+[[{{ arxiv_icon }} arXiv:2610.19331]](https://arxiv.org/abs/2610.19331)
 
 1. Yuichiro Hoshino, **Hideyuki Tachibana**, Muneyoshi Inahara, Hiroto Takegawa,
 **"RAD: Redundancy-Aware Distillation for Hybrid Models via Self-Speculative Decoding,"**
-arXiv:2505.22135, 2025
-[[arXiv](https://arxiv.org/abs/2505.22135)]
+2025
+[[{{ arxiv_icon }} arXiv:2505.22135]](https://arxiv.org/abs/2505.22135)
 
 1. **Hideyuki Tachibana**, Mocho Go, Muneyoshi Inahara, Yotaro Katayama, Yotaro Watanabe,
 **"Quasi-Taylor Samplers for Diffusion Generative Models based on Ideal Derivatives,"**
-arXiv:2112.13339, 2021
-[[arXiv](https://arxiv.org/abs/2112.13339)]
+2021
+[[{{ arxiv_icon }} arXiv:2112.13339]](https://arxiv.org/abs/2112.13339)
+[[{{ audio_icon }} WaveGRIT audio]](https://tachi-hi.github.io/research/wavegrit/index.html)
 
 ## Non-refereed Articles/Presentations
 
 1. 政野美和, 清丸寛一, 欅惇志, 堀尾海斗, 源怜維, 欅リベカ, 中山功太, **橘秀幸**, 河原大輔,
 **"LLMの生成テキストの真偽検証のための日本語真偽判定データセットの構築"**,
 *言語処理学会第32回年次大会 (NLP 2026)*, Q4-19, pp. 1969-1974, 2026年3月10日，宇都宮（ライトキューブ宇都宮）
-[[PDF](https://www.anlp.jp/proceedings/annual_meeting/2026/pdf_dir/Q4-19.pdf)]
-[[Program](https://anlp.jp/proceedings/annual_meeting/2026/index.html#Q4-19)]
+[[{{ pdf_icon }} ANLP]](https://www.anlp.jp/proceedings/annual_meeting/2026/pdf_dir/Q4-19.pdf)
+[[{{ program_icon }} Program]](https://anlp.jp/proceedings/annual_meeting/2026/index.html#Q4-19)
 
 1. 政野美和, 欅リベカ, 欅惇志, 清丸寛一, 中山功太, 堀尾海斗, 源怜維, **橘秀幸**, 河原大輔,
 **"LLMの生成テキストの真偽検証のための日本語言説分解データセットの構築と評価"**,
 *言語処理学会第32回年次大会 (NLP 2026)*, Q3-7, pp. 1394-1399, 2026年3月10日，宇都宮（ライトキューブ宇都宮）
-[[PDF](https://www.anlp.jp/proceedings/annual_meeting/2026/pdf_dir/Q3-7.pdf)]
-[[Program](https://anlp.jp/proceedings/annual_meeting/2026/index.html#Q3-7)]
+[[{{ pdf_icon }} ANLP]](https://www.anlp.jp/proceedings/annual_meeting/2026/pdf_dir/Q3-7.pdf)
+[[{{ program_icon }} Program]](https://anlp.jp/proceedings/annual_meeting/2026/index.html#Q3-7)
 
 1. 清丸寛一, 出口祥之, 政野美和, 源怜維, 堀尾海斗, 欅惇志, 中山功太, **橘秀幸**, 欅リベカ, 河原大輔,
 **"LLM-jp FactCheck：学習コーパスに照らした真偽検証によるモデル応答の分析"**,
 *言語処理学会第32回年次大会 (NLP 2026)*, P1-3, pp. 248-253, 2026年3月10日，宇都宮（ライトキューブ宇都宮）
-[[PDF](https://www.anlp.jp/proceedings/annual_meeting/2026/pdf_dir/P1-3.pdf)]
-[[Program](https://anlp.jp/proceedings/annual_meeting/2026/index.html#P1-3)]
+[[{{ pdf_icon }} ANLP]](https://www.anlp.jp/proceedings/annual_meeting/2026/pdf_dir/P1-3.pdf)
+[[{{ program_icon }} Program]](https://anlp.jp/proceedings/annual_meeting/2026/index.html#P1-3)
 
 1. 星野悠一郎, **橘秀幸**, 稲原宗能, 竹川洋都, **"RAD: Redundancy-Aware Distillation for Hybrid Models via Self-Speculative Decoding,"**
 *第28回情報論的学習理論ワークショップ (IBIS 2025)*, 1a-R-46, 2025年11月12日，那覇（那覇文化芸術劇場なはーと）
-[[arXiv:2505.22135](https://arxiv.org/abs/2505.22135)]
-[[Program](https://ibisml.org/ibis2025/posters/#1a-regular)]
+[[{{ arxiv_icon }} arXiv:2505.22135]](https://arxiv.org/abs/2505.22135)
+[[{{ program_icon }} Program]](https://ibisml.org/ibis2025/posters/#1a-regular)
 
 1. 政野美和, 欅リベカ, 欅惇志, 清丸寛一, 中山功太, 堀尾海斗, 源怜維, **橘秀幸**, 河原大輔, **"LLMの生成テキストの真偽検証のための日本語言説分解データセットの構築"**,
 *情報処理学会 第265回自然言語処理研究発表会*, No. 1, pp. 1-12, 2025年9月21日，鹿児島（鹿児島大学）
-[[J-GLOBAL](https://jglobal.jst.go.jp/detail?JGLOBAL_ID=202502244804283594)]
-[[Program](https://www.ipsj.or.jp/kenkyukai/event/nl265.html#hdg2)]
+[[J-GLOBAL]](https://jglobal.jst.go.jp/detail?JGLOBAL_ID=202502244804283594)
+[[{{ program_icon }} Program]](https://www.ipsj.or.jp/kenkyukai/event/nl265.html#hdg2)
 
 1. 政野美和, 欅リベカ, 欅惇志, 清丸寛一, 中山功太, 堀尾海斗, 源怜維, **橘秀幸**, 河原大輔, **"LLMの生成テキストの真偽検証のための日本語言説分解データセットの構築"**,
 *第20回YANSシンポジウム*, S5-P31, 2025年9月19日，浜松（アクトシティ浜松）
-[[Program](https://yans.anlp.jp/entry/yans2025program#1400-1500-ポスターセッション-5)]
+[[{{ program_icon }} Program]](https://yans.anlp.jp/entry/yans2025program#1400-1500-ポスターセッション-5)
 
 1. 政野美和, 欅リベカ, 欅惇志, 清丸寛一, 中山功太, 堀尾海斗, 源怜維, **橘秀幸**, 河原大輔, **"LLMの生成テキストの真偽検証のための日本語言説分解データセットの構築"**,
 *言語資源ワークショップ2025*, i1_2Cs, 2025年8月28日，オンライン開催
-[[PDF](https://clrd.ninjal.ac.jp/lrw/lrw2025/i1-2Cs.pdf)]
-[[Program](https://clrd.ninjal.ac.jp/lrw2025-programme.html)]
-[[開催案内](https://www.ninjal.ac.jp/events_jp/20250828/)]
+[[{{ pdf_icon }} NINJAL]](https://clrd.ninjal.ac.jp/lrw/lrw2025/i1-2Cs.pdf)
+[[{{ program_icon }} Program]](https://clrd.ninjal.ac.jp/lrw2025-programme.html)
+[[{{ program_icon }} 開催案内]](https://www.ninjal.ac.jp/events_jp/20250828/)
 
 1. 矢野千紘, 呉孟超, **橘秀幸**, 竹川洋都, 渡邉陽太郎, **"大規模モデルの蒸留を用いた日本語文埋め込みモデル"**,
 *第19回YANSシンポジウム*, S1-P35, 2024年9月5日，大阪（梅田スカイビル）
-[[Program](https://yans.anlp.jp/entry/yans2024program#1140-1240-ポスターセッション-1)]
+[[{{ program_icon }} Program]](https://yans.anlp.jp/entry/yans2024program#1140-1240-ポスターセッション-1)
 
 1. **橘秀幸**, **"AIはチャットAIの作り話を見破れるか？"**,
 *武蔵野市寄付講座「現代教養特講」現代社会を支えるデータサイエンス・AI・Web3*, 第4回, 2024年5月17日，東京（亜細亜大学）
-[[Program](https://www.musashino.or.jp/_res/projects/default_project/_page_/001/005/922/kihu20241.pdf#page=2)]
-[[researchmap](https://researchmap.jp/tachi-hi/social_contribution/46464346)]
+[[{{ pdf_icon }} Program]](https://www.musashino.or.jp/_res/projects/default_project/_page_/001/005/922/kihu20241.pdf#page=2)
+[[researchmap]](https://researchmap.jp/tachi-hi/social_contribution/46464346)
 
 1. 矢野千紘, 福地成彦, 深澤笙子, **橘秀幸**, 渡邉陽太郎,
 **"LoRAを用いた大規模多言語文埋め込みモデルの構築"**,
 *第18回YANSシンポジウム*, S5-P26, 2023年8月31日，東京（浅草橋ヒューリックホール）
-[[Program](https://yans.anlp.jp/entry/yans2023program#1400-1500-ポスターセッション-5)]
+[[{{ program_icon }} Program]](https://yans.anlp.jp/entry/yans2023program#1400-1500-ポスターセッション-5)
 
 1. 竹川佳成, 平田圭二, 糸山克寿, 大石康智, **橘秀幸**, 寺澤洋子, 土井啓成, 平野砂峰旅, 深山覚, 松原正樹, **“新博士によるパネルディスカッションIV「新博士さんいらっしゃい!」”**,
 *情処研報*, MUS-104, No. 12, pp. 1-5, 2014年8月26日，京都（京都大学）
-[[IPSJ](https://ipsj.ixsq.nii.ac.jp/records/102552)]
-[[Program](https://www.ipsj.or.jp/kenkyukai/event/mus104.html)]
+[[IPSJ]](https://ipsj.ixsq.nii.ac.jp/records/102552)
+[[{{ program_icon }} Program]](https://www.ipsj.or.jp/kenkyukai/event/mus104.html)
 
 1. **橘秀幸**, 亀岡弘和, 小野順貴, 嵯峨山茂樹, **“スペクトログラムの長距離滑らかさを考慮した調波打楽器音分離”**,
 *情処研報*, MUS-99, No. 22, pp. 1-6, 2013年5月11日，東京（お茶の水女子大学）
-[[IPSJ](https://ipsj.ixsq.nii.ac.jp/records/91817)]
-[[Program](https://www.ipsj.or.jp/kenkyukai/event/mus99.html)]
+[[IPSJ]](https://ipsj.ixsq.nii.ac.jp/records/91817)
+[[{{ program_icon }} Program]](https://www.ipsj.or.jp/kenkyukai/event/mus99.html)
 
 1. **橘秀幸**, 水野優, 小野順貴, 嵯峨山茂樹, **“歌声抑圧手法とピッチ変換手法に基づくリアルタイム自動カラオケ生成システムEuterpe,”**
 *日本音響学会講演論文集（秋）*, 2-10-11, 2012年9月20日，長野（信州大学）
-[[Program](https://acoustics.jp/cms/wp_asj/wp-content/uploads/2019/02/2012autumn_program.pdf#page=18)]
+[[{{ github_icon }} Euterpe]](https://github.com/tachi-hi/euterpe "GitHub")
+[[{{ pdf_icon }} Program]](https://acoustics.jp/cms/wp_asj/wp-content/uploads/2019/02/2012autumn_program.pdf#page=18)
 
 1. 齋藤大輔, 石原達馬, **橘秀幸**, 亀岡弘和, 嵯峨山茂樹, **“声質空間上での変換を用いた歌声らしさの転写,”**
 *日本音響学会講演論文集（秋）*, 1-2-8, 2012年9月19日，長野（信州大学）
-[[Author's copy (PDF)](https://www.kecl.ntt.co.jp/people/kameoka.hirokazu/publications/Saito2012ASJ09published.pdf)]
-[[Program](https://acoustics.jp/cms/wp_asj/wp-content/uploads/2019/02/2012autumn_program.pdf#page=3)]
+[[{{ pdf_icon }} NTT CS Labs]](https://www.kecl.ntt.co.jp/people/kameoka.hirokazu/publications/Saito2012ASJ09published.pdf)
+[[{{ pdf_icon }} Program]](https://acoustics.jp/cms/wp_asj/wp-content/uploads/2019/02/2012autumn_program.pdf#page=3)
 
 1. 安藤大地, 阿部ちひろ, 遠藤秀行, 伊藤仁, 伊東直哉, 三木翔太, 森勢将雅, 中村友彦, 岡田美咲, 佐々木将人, 澤田真吾, **橘秀幸**, 飛世速光, 宇野愛, 魚田知美, 山田祐雅, 山本龍一, **“デモンストレーション：音楽情報処理の研究紹介XI,”**
 *情処研報*, MUS-96, No. 18, pp. 1-10, 2012年8月10日，金沢（近江町交流プラザ）
-[[PDF](https://ipsj.ixsq.nii.ac.jp/record/83415/files/IPSJ-MUS12096018.pdf)]
-[[Program](https://www.ipsj.or.jp/kenkyukai/event/mus96.html)]
+[[{{ pdf_icon }} IPSJ]](https://ipsj.ixsq.nii.ac.jp/record/83415/files/IPSJ-MUS12096018.pdf)
+[[{{ program_icon }} Program]](https://www.ipsj.or.jp/kenkyukai/event/mus96.html)
 
 	* **橘秀幸**, 水野優, 小野順貴, 嵯峨山茂樹, **“Euterpe1.1: 自動カラオケ（マイナスワン）生成システム”**
 
 1. 齋藤大輔, 石原達馬, **橘秀幸**, 亀岡弘和, 嵯峨山茂樹, **“声質空間上での変換に基づく歌声らしさの転写に関する検討,”**
 *情処研報*, MUS-96, No. 6, pp. 1-6, 2012年8月9日，金沢（近江町交流プラザ）
-[[IPSJ](https://ipsj.ixsq.nii.ac.jp/records/83403)]
-[[Program](https://www.ipsj.or.jp/kenkyukai/event/mus96.html)]
+[[IPSJ]](https://ipsj.ixsq.nii.ac.jp/records/83403)
+[[{{ program_icon }} Program]](https://www.ipsj.or.jp/kenkyukai/event/mus96.html)
 
 1. **橘秀幸**, 亀岡弘和, 小野順貴, 嵯峨山茂樹, **“スペクトログラムの滑らかさの異方性に基づく調波音・打楽器音分離の各手法の性能比較,”**
 *日本音響学会講演論文集（秋）*, 1-3-14, pp. 901-904, 2011年9月20日，松江（島根大学）
-[[Author's copy (PDF)](https://www.kecl.ntt.co.jp/people/kameoka.hirokazu/publications/Tachibana2011ASJ09published.pdf)]
-[[Program](https://acoustics.jp/cms/wp_asj/wp-content/uploads/2019/02/2011autumn_program.pdf#page=4)]
+[[{{ pdf_icon }} NTT CS Labs]](https://www.kecl.ntt.co.jp/people/kameoka.hirokazu/publications/Tachibana2011ASJ09published.pdf)
+[[{{ pdf_icon }} Program]](https://acoustics.jp/cms/wp_asj/wp-content/uploads/2019/02/2011autumn_program.pdf#page=4)
 
 1. 水野優, **橘秀幸**, 嵯峨山茂樹, **“指揮／演奏追従再生システムのための音楽音響信号の位相再構成法に基づく実時間テンポ変換,”**
 *日本音響学会講演論文集（秋）*, 1-3-12, pp. 897-898, 2011年9月20日，松江（島根大学）
-[[Program](https://acoustics.jp/cms/wp_asj/wp-content/uploads/2019/02/2011autumn_program.pdf#page=4)]
+[[{{ pdf_icon }} Program]](https://acoustics.jp/cms/wp_asj/wp-content/uploads/2019/02/2011autumn_program.pdf#page=4)
 
 1. **橘秀幸**, 小野順貴, 嵯峨山茂樹, **“変動長スペクトル特徴量を用いた朗読音声と歌声の判別,”**
 *日本音響学会講演論文集（春）*, 1-5-1, 2011年3月9日，東京（早稲田大学）
-[[Program](https://acoustics.jp/cms/wp_asj/wp-content/uploads/2019/02/2011spring_program.pdf#page=2)]
+[[{{ pdf_icon }} Program]](https://acoustics.jp/cms/wp_asj/wp-content/uploads/2019/02/2011spring_program.pdf#page=2)
 
 1. **橘秀幸**, 小野順貴, 嵯峨山茂樹, **“周波数-変動長フィルタによる音声強調,”**
 *電子情報通信学会技術研究報告*, Vol. 110, No. 452, SP2010-130, pp. 89–94, (日本音響学会聴覚研究会資料, Vol. 41, No. 2, H-2011-29, pp. 163–168), 2011年3月5日，東京（東京大学）
-[[IEICE](https://ken.ieice.org/ken/paper/20110305x0FS/)]
+[[IEICE]](https://ken.ieice.org/ken/paper/20110305x0FS/)
 
 1. **橘秀幸**, 小野順貴, 嵯峨山茂樹, **“複数スペクトログラムに基づく信号の変動スペクトル表現とそれに基づく信号の新しい分析・分離手法の検討,”**
 *第25回信号処理シンポジウム*, B1-1, pp. 171-176, 2010年11月24日，奈良（奈良女子大学）
-[[Program](https://www.ieice.org/~sip/symp/2010/?cmd=program)]
+[[{{ program_icon }} Program]](https://www.ieice.org/~sip/symp/2010/?cmd=program)
 
 1. **橘秀幸**, 小野順貴, 嵯峨山茂樹, **“HPSS に基づく音響信号の多重解像度時間周波数解析,”**
 *日本音響学会講演論文集（秋）*, 3-10-5, pp. 607-608, 2010年9月16日，吹田（関西大学）
-[[Program](https://acoustics.jp/cms/wp_asj/wp-content/uploads/2019/02/2010autumn_program.pdf#page=27)]
+[[{{ pdf_icon }} Program]](https://acoustics.jp/cms/wp_asj/wp-content/uploads/2019/02/2010autumn_program.pdf#page=27)
 
 1. **橘秀幸**, 水野優, 小野順貴, 嵯峨山茂樹, **“カラオケ(マイナスワン) 演奏生成システム「Euterpe(エウテルペ)」,”**
 *CrestMuse Symposium 2010*, 2010年9月13日，西宮（関西学院大学）
-[[開催報告](https://www.jst.go.jp/kisoken/crest/report/sh_heisei17/media/02katayori.pdf#page=84)]
+[[{{ pdf_icon }} 開催報告]](https://www.jst.go.jp/kisoken/crest/report/sh_heisei17/media/02katayori.pdf#page=84)
 
 1. 鈴木隆文, **橘秀幸**, 戸高貴文, 古川浩太郎, 満渕邦彦, **“針筋電信号による指の動作推定（末梢神経信号による義手制御を目指して）,”**
 *日本機械学会第22回バイオエンジニアリング講演会*, 1018, p. 182, 2010年1月9–10日，岡山（岡山理科大学）
-[[Paper (J-Stage)](https://doi.org/10.1299/jsmebio.2009.22.182)]
+[[J-STAGE]](https://doi.org/10.1299/jsmebio.2009.22.182)
 
 1. **Hideyuki Tachibana**, Takuma Ono, Nobutaka Ono, Shigeki Sagayama,
 **"Melody Extraction in Music Audio Signals by Melodic Component Enhancement and Pitch Tracking,"**
 *MIREX 2009*, Audio Melody Extraction (extended abstract), Oct. 2009, Kobe, Japan.
-[[Program](https://ismir2009.ismir.net/program.html)]
+[[{{ rg_icon }} ResearchGate]](https://www.researchgate.net/publication/228408717_MELODY_EXTRACTION_IN_MUSIC_AUDIO_SIGNALS_BY_MELODIC_COMPONENT_ENHANCEMENT_AND_PITCH_TRACKING)
+[[{{ program_icon }} Program]](https://ismir2009.ismir.net/program.html)
 
 1. **橘秀幸**, 小野拓磨, 小野順貴, 嵯峨山茂樹, **“歌声のゆらぎに着目した歌声強調に基づく音楽音響信号のメロディライン推定,”**
 *日本音響学会講演論文集（秋）*, 2-5-7, pp. 843-844, 2009年9月16日，郡山（日本大学）
-[[Program](https://acoustics.jp/cms/wp_asj/wp-content/uploads/2019/02/H21_autumn_meeting_program.pdf#page=15)]
+[[{{ pdf_icon }} Program]](https://acoustics.jp/cms/wp_asj/wp-content/uploads/2019/02/H21_autumn_meeting_program.pdf#page=15)
 
 1. **橘秀幸**, 小野順貴, 嵯峨山茂樹, **“スペクトルの時間変化に基づく音楽音響信号からの歌声成分の強調と抑圧,”**
 *情処研報*, MUS-81, No. 12, pp. 1-6, 2009年7月30日，福島（ホテル聚楽）
-[[CiNii Research](https://cir.nii.ac.jp/crid/1520853834463358464)]
-[[Program](https://www.ipsj.or.jp/09sig/kaikoku/2009/MUS81.html)]
+[[CiNii Research]](https://cir.nii.ac.jp/crid/1520853834463358464)
+[[{{ program_icon }} Program]](https://www.ipsj.or.jp/09sig/kaikoku/2009/MUS81.html)
 
 1. **橘秀幸**, 小野順貴, 嵯峨山茂樹, **“多重HPSS 法による混合音中の音声強調,”**
 *日本音響学会講演論文集（春）*, 3-9-7, pp. 721-722, 2009年3月19日，東京（東京工業大学）
-[[Program](https://acoustics.jp/cms/wp_asj/wp-content/uploads/2019/02/H21_spring_meeting_program.pdf#page=29)]
+[[{{ pdf_icon }} Program]](https://acoustics.jp/cms/wp_asj/wp-content/uploads/2019/02/H21_spring_meeting_program.pdf#page=29)
 
 1. **橘秀幸**, 小野順貴, 嵯峨山茂樹, **“多重HPSS 法によるモノラル音楽音響信号に対するボーカル抑圧,”**
 *日本音響学会講演論文集（春）*, 2-8-8, pp. 853-854, 2009年3月18日，東京（東京工業大学）
-[[Program](https://acoustics.jp/cms/wp_asj/wp-content/uploads/2019/02/H21_spring_meeting_program.pdf#page=19)]
+[[{{ rg_icon }} ResearchGate]](https://www.researchgate.net/publication/362231470_Vocal_Sound_Suppression_in_Monaural_Audio_Signals_by_Multi-stage_Harmonic-Percussive_Sound_Separation_HPSS)
+[[{{ pdf_icon }} Program]](https://acoustics.jp/cms/wp_asj/wp-content/uploads/2019/02/H21_spring_meeting_program.pdf#page=19)
 
 1. **橘秀幸**, 鈴木隆文, 満渕邦彦, **“義手制御に向けた針筋電信号による手指状態推定‐単収縮モデルを用いた推定手法の提案‐”**,
 *電子情報通信学会技術研究報告*, NC2008-56, pp. 107-110, (電気学会研究会資料Vol. MBE-08, pp. 53-56), 2008年10月24日，仙台（東北大学）
-[[Abstract (IEICE)](https://ken.ieice.org/ken/paper/20081024NagM/eng/)]
+[[Abstract (IEICE)]](https://ken.ieice.org/ken/paper/20081024NagM/eng/)

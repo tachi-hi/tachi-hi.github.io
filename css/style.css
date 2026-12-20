@@ -210,7 +210,7 @@ tr:nth-child(even) {
   color: #0766b3;
 }
 
-.publications #publication-history,
+.publications #publication-updated,
 .publications blockquote {
   color: #526577;
   font-size: 0.8125rem;
@@ -250,6 +250,12 @@ tr:nth-child(even) {
 
 .publications li a {
   font-size: 0.92em;
+}
+
+.publications li a i[aria-hidden="true"] {
+  margin-inline-start: 0.12em;
+  font-size: 1.06em;
+  vertical-align: -0.06em;
 }
 
 @media (min-width: 20em) {
