@@ -11,6 +11,7 @@ custom_js:
 {% capture arxiv_icon %}<i class="ai ai-arxiv" aria-hidden="true"></i>{% endcapture %}
 {% capture rg_icon %}<i class="fa-brands fa-researchgate" aria-hidden="true"></i>{% endcapture %}
 {% capture github_icon %}<i class="fa-brands fa-github" aria-hidden="true"></i>{% endcapture %}
+{% capture hf_icon %}<span aria-hidden="true">🤗</span>{% endcapture %}
 {% capture pdf_icon %}<i class="fa-solid fa-file-pdf" aria-hidden="true"></i>{% endcapture %}
 {% capture program_icon %}<i class="fa-regular fa-calendar-days" aria-hidden="true"></i>{% endcapture %}
 {% capture ieee_icon %}<i class="ai ai-ieee" aria-hidden="true"></i>{% endcapture %}
@@ -124,6 +125,8 @@ pp. 2362-2375, May 2026, Palma de Mallorca, Spain (hybrid).
 pp. 2211-2219, May 2026, Palma de Mallorca, Spain (hybrid).
 [[{{ pdf_icon }} ACL Anthology]](https://aclanthology.org/2026.lrec-1.173/)
 [[{{ arxiv_icon }} arXiv:2506.06955]](https://arxiv.org/abs/2506.06955)
+[[{{ hf_icon }} Hugging Face Dataset]](https://huggingface.co/datasets/nguyenthanhasia/BIS_Reasoning_v1.0)
+[[{{ hf_icon }} Project Page]](https://huggingface.co/spaces/nguyenthanhasia/BIS_Reasoning_v1.0 "Hugging Face Spaces")
 
 1. Chihiro Yano, Akihiko Fukuchi, Shoko Fukasawa, **Hideyuki Tachibana**, Yotaro Watanabe,
 **"Multilingual Sentence-T5: Scalable Sentence Encoders for Multilingual Applications,"**
