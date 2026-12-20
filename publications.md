@@ -125,6 +125,7 @@ pp. 2362-2375, May 2026, Palma de Mallorca, Spain (hybrid).
 pp. 2211-2219, May 2026, Palma de Mallorca, Spain (hybrid).
 [[{{ pdf_icon }} ACL Anthology]](https://aclanthology.org/2026.lrec-1.173/)
 [[{{ arxiv_icon }} arXiv:2506.06955]](https://arxiv.org/abs/2506.06955)
+[[{{ hf_icon }} Hugging Face Papers]](https://huggingface.co/papers/2506.06955)
 [[{{ hf_icon }} Hugging Face Dataset]](https://huggingface.co/datasets/nguyenthanhasia/BIS_Reasoning_v1.0)
 [[{{ hf_icon }} Project Page]](https://huggingface.co/spaces/nguyenthanhasia/BIS_Reasoning_v1.0 "Hugging Face Spaces")
 
@@ -133,6 +134,8 @@ pp. 2211-2219, May 2026, Palma de Mallorca, Spain (hybrid).
 *LREC-COLING 2024*, pp. 11849-11858, May 2024, Turin, Italy (hybrid).
 [[{{ pdf_icon }} ACL Anthology]](https://aclanthology.org/2024.lrec-main.1034/)
 [[{{ arxiv_icon }} arXiv:2403.17528]](https://arxiv.org/abs/2403.17528)
+[[{{ hf_icon }} Hugging Face Papers]](https://huggingface.co/papers/2403.17528)
+[[{{ hf_icon }} m-ST5]](https://huggingface.co/pkshatech/m-ST5 "Hugging Face Model")
 
 1. Mocho Go, **Hideyuki Tachibana**,
 **"gSwin: Gated MLP Vision Model with Hierarchical Structure of Shifted Window,"**
@@ -171,6 +174,7 @@ pp. 8059-8063, May 2020, Barcelona, Spain (fully virtual).
 pp. 4784-4788, Apr. 2018, Calgary, Canada.
 [[{{ ieee_icon }} IEEE Xplore]](https://doi.org/10.1109/ICASSP.2018.8461829)
 [[{{ arxiv_icon }} arXiv:1710.08969]](https://arxiv.org/abs/1710.08969)
+[[{{ hf_icon }} Hugging Face Papers]](https://huggingface.co/papers/1710.08969)
 [[{{ audio_icon }} DCTTS audio]](https://tachi-hi.github.io/tts_samples/)
 
 1. **Hideyuki Tachibana**, Hirokazu Kameoka, Nobutaka Ono, Shigeki Sagayama,
@@ -216,6 +220,11 @@ pp. 3733-3736, Apr. 2009, Taipei, Taiwan.
 **"LLM-jp-4 Technical Report,"**
 2026
 [[{{ arxiv_icon }} arXiv:2610.19331]](https://arxiv.org/abs/2610.19331)
+[[{{ hf_icon }} Hugging Face Papers]](https://huggingface.co/papers/2610.19331)
+[[{{ hf_icon }} LLM-jp-4 Models]](https://huggingface.co/collections/llm-jp/llm-jp-4-models "Hugging Face Collection")
+[[{{ hf_icon }} SFT data]](https://huggingface.co/datasets/llm-jp/llm-jp-4-thinking-sft-data "Hugging Face Dataset")
+[[{{ hf_icon }} DPO data (8B)]](https://huggingface.co/datasets/llm-jp/llm-jp-4-8b-thinking-dpo-data "Hugging Face Dataset")
+[[{{ hf_icon }} DPO data (32B-A3B)]](https://huggingface.co/datasets/llm-jp/llm-jp-4-32b-a3b-thinking-dpo-data "Hugging Face Dataset")
 
 1. Yuichiro Hoshino, **Hideyuki Tachibana**, Muneyoshi Inahara, Hiroto Takegawa,
 **"RAD: Redundancy-Aware Distillation for Hybrid Models via Self-Speculative Decoding,"**
@@ -271,6 +280,8 @@ pp. 3733-3736, Apr. 2009, Taipei, Taiwan.
 1. 矢野千紘, 呉孟超, **橘秀幸**, 竹川洋都, 渡邉陽太郎, **"大規模モデルの蒸留を用いた日本語文埋め込みモデル"**,
 *第19回YANSシンポジウム*, S1-P35, 2024年9月5日，大阪（梅田スカイビル）
 [[{{ program_icon }} Program]](https://yans.anlp.jp/entry/yans2024program#1140-1240-ポスターセッション-1)
+[[{{ hf_icon }} GLuCoSE-base-ja-v2]](https://huggingface.co/pkshatech/GLuCoSE-base-ja-v2 "Hugging Face Model")
+[[{{ hf_icon }} RoSEtta-base-ja]](https://huggingface.co/pkshatech/RoSEtta-base-ja "Hugging Face Model")
 
 1. **橘秀幸**, **"AIはチャットAIの作り話を見破れるか？"**,
 *武蔵野市寄付講座「現代教養特講」現代社会を支えるデータサイエンス・AI・Web3*, 第4回, 2024年5月17日，東京（亜細亜大学）
@@ -281,6 +292,7 @@ pp. 3733-3736, Apr. 2009, Taipei, Taiwan.
 **"LoRAを用いた大規模多言語文埋め込みモデルの構築"**,
 *第18回YANSシンポジウム*, S5-P26, 2023年8月31日，東京（浅草橋ヒューリックホール）
 [[{{ program_icon }} Program]](https://yans.anlp.jp/entry/yans2023program#1400-1500-ポスターセッション-5)
+[[{{ hf_icon }} m-ST5]](https://huggingface.co/pkshatech/m-ST5 "Hugging Face Model")
 
 1. 竹川佳成, 平田圭二, 糸山克寿, 大石康智, **橘秀幸**, 寺澤洋子, 土井啓成, 平野砂峰旅, 深山覚, 松原正樹, **“新博士によるパネルディスカッションIV「新博士さんいらっしゃい!」”**,
 *情処研報*, MUS-104, No. 12, pp. 1-5, 2014年8月26日，京都（京都大学）
