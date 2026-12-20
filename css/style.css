@@ -258,6 +258,18 @@ tr:nth-child(even) {
   vertical-align: -0.06em;
 }
 
+/* リンクの文字色を保ち、掲載先や資料の種類に応じてアイコンを色分けする。 */
+.publications .ai-arxiv { color: #b31b1b; }
+.publications .ai-ieee { color: #00629b; }
+.publications .fa-researchgate { color: #007e70; }
+.publications .fa-github { color: #24292f; }
+.publications .fa-amazon { color: #b45300; }
+.publications .fa-book-open { color: #176957; }
+.publications .fa-file-pdf { color: #c5322b; }
+.publications .fa-calendar-days { color: #985a12; }
+.publications .fa-headphones,
+.publications .fa-video { color: #7043a4; }
+
 @media (min-width: 20em) {
   .publications li a {
     white-space: nowrap;
